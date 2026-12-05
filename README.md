@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-Étudiant en 3ᵉ année Génie Informatique à l’EMSI <br>
+Étudiant en 4ᵉ année Génie Informatique à l’EMSI <br>
 Développeur Web & Logiciel à Casablanca
 </h3>
 
@@ -13,7 +13,7 @@ Développeur Web & Logiciel à Casablanca
 
 ## 👨‍💻 À propos de moi
 
-- 🎓 Étudiant en **3ᵉ année Génie Informatique à l’EMSI**
+- 🎓 Étudiant en **4ᵉ année Génie Informatique à l’EMSI**
 - 🎓 Titulaire d’un **Bac+2 Technicien Spécialisé en Développement Informatique – OFPPT**
 - 💻 Passionné par le **développement web**, le **développement logiciel** et les **bases de données**
 - 🔭 Je travaille sur des projets web avec **Laravel, React.js et Spring Boot**
