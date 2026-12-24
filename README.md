@@ -24,14 +24,14 @@ Une application de gestion pour les sociétés de livraison dont les colis sont 
 ### TechStore
 
 <a href="https://github.com/Project-TechnoStore/TechStore">
-  <img src="assets/techstore.jpg" width="720" alt="Page d’accueil de TechStore avec une carte mère en 3D et l’accès au catalogue et au configurateur PC">
+  <img src="assets/techstore-page.jpg" width="720" alt="Page d’accueil complète de TechStore : accueil en 3D, catalogue, produits mis en avant, configurateur PC et pied de page">
 </a>
 
 Boutique en ligne de matériel informatique : catalogue, comparateur, panier, commande et administration. Le configurateur vérifie que les pièces d’un PC sont compatibles avant l’achat.
 
 `C#` `ASP.NET Core MVC` `SQL Server` `SignalR` `three.js` `Docker`
 
-[Voir le code](https://github.com/Project-TechnoStore/TechStore) · Projet d’équipe à trois, EMSI
+[Voir le code](https://github.com/Project-TechnoStore/TechStore) · Projet d’équipe à trois, EMSI · Photos des produits ([crédits](assets/CREDITS.md))
 
 ### PinGallery
 
