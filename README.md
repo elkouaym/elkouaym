@@ -21,6 +21,38 @@ Une application de gestion pour les sociétés de livraison dont les colis sont 
 
 ## Autres projets
 
+### TechStore
+
+<a href="https://github.com/Project-TechnoStore/TechStore">
+  <img src="assets/techstore.jpg" width="720" alt="Page d’accueil de TechStore avec une carte mère en 3D et l’accès au catalogue et au configurateur PC">
+</a>
+
+Boutique en ligne de matériel informatique : catalogue, comparateur, panier, commande et administration. Le configurateur vérifie que les pièces d’un PC sont compatibles avant l’achat.
+
+`C#` `ASP.NET Core MVC` `SQL Server` `SignalR` `three.js` `Docker`
+
+[Voir le code](https://github.com/Project-TechnoStore/TechStore) · Projet d’équipe à trois, EMSI
+
+### PinGallery
+
+<img src="assets/pingallery.jpg" width="720" alt="Page d’accueil de PinGallery : photos en grille avec titre, mots-clés, auteur et mentions J’aime">
+
+Plateforme de partage de photos : publications, albums, commentaires, abonnements et notifications. La recherche fonctionne aussi par mot-clé et par couleur dominante.
+
+`Python` `Django` `JavaScript` `Tailwind CSS`
+
+Code privé · Projet d’équipe à trois, EMSI · Photos de démonstration ([crédits](assets/CREDITS.md))
+
+### Baraka FOOD
+
+<img src="assets/barakafood.png" width="720" alt="Écran de Baraka FOOD : dons ouverts, associations proposées par Smart Matching et réservations">
+
+Application de bureau, encore en développement, qui aide à redistribuer les surplus alimentaires aux associations. Pour chaque don, le Smart Matching propose les associations les mieux placées, puis l’application gère les réservations et les statistiques.
+
+`Java 21` `JavaFX` `JDBC` `MySQL` `Hibernate` `JUnit 5`
+
+Code privé · Projet d’équipe à trois, EMSI · Données fictives
+
 ### Détection d’anomalies réseau
 
 <a href="https://github.com/elkouaym/network-traffic-anomaly-detection">
@@ -59,9 +91,9 @@ Vérifie qu’une sauvegarde contient bien vos fichiers, même renommés ou dép
 
 ## Technologies
 
-- **Langages :** Python, Java, JavaScript, TypeScript, PHP, C++, Go, SQL
-- **Web :** HTML, CSS, React, Flask, FastAPI, Laravel, Spring Boot, Django
-- **Données :** PostgreSQL, MySQL, SQLite, pandas, scikit-learn
+- **Langages :** Python, Java, JavaScript, TypeScript, PHP, C#, C++, Go, SQL
+- **Web :** HTML, CSS, React, Flask, FastAPI, Laravel, Spring Boot, Django, ASP.NET Core
+- **Données :** PostgreSQL, MySQL, SQL Server, SQLite, pandas, scikit-learn
 - **Outils :** Git, GitHub Actions, Docker, Linux
 
 ## Activité GitHub
