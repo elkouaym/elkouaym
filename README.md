@@ -21,9 +21,41 @@ Une application de gestion pour les sociétés de livraison dont les colis sont 
 
 ## Autres projets
 
-- **[Détection d’anomalies réseau](https://github.com/elkouaym/network-traffic-anomaly-detection)** (Python, scikit-learn) : repère les minutes de trafic inhabituelles et mesure ses propres erreurs, sur des données simulées.
-- **[NetPulse](https://github.com/elkouaym/netpulse-4iir)** (Python, SQLite) : mesure la stabilité d’une connexion HTTPS et exporte les résultats en CSV.
-- **[Noskhati](https://github.com/elkouaym/noskhati)** (Go) : vérifie qu’une sauvegarde contient bien vos fichiers, même renommés ou déplacés.
+### Détection d’anomalies réseau
+
+<a href="https://github.com/elkouaym/network-traffic-anomaly-detection">
+  <img src="assets/anomalies-reseau.png" width="720" alt="Graphique des scores d’anomalie par minute : 14 anomalies retrouvées sur 20 et 4 fausses alertes">
+</a>
+
+Repère les minutes de trafic inhabituelles, puis mesure ses propres erreurs. Dans l’exemple ci-dessus, il retrouve 14 anomalies sur 20, avec 4 fausses alertes.
+
+`Python` `scikit-learn` `pandas` `Matplotlib`
+
+[Voir le code](https://github.com/elkouaym/network-traffic-anomaly-detection) · Données simulées
+
+### NetPulse
+
+<a href="https://github.com/elkouaym/netpulse-4iir">
+  <img src="assets/netpulse.png" width="720" alt="Démo de NetPulse dans le terminal : pour chaque site, vérifications réussies, latence moyenne et plus longue série d’échecs">
+</a>
+
+Mesure la stabilité d’une connexion HTTPS : vérifications réussies, latence moyenne et plus longue série d’échecs. Les résultats s’exportent en CSV.
+
+`Python` `SQLite`
+
+[Voir le code](https://github.com/elkouaym/netpulse-4iir) · Démo avec des mesures fictives
+
+### Noskhati
+
+<a href="https://github.com/elkouaym/noskhati">
+  <img src="assets/noskhati.png" width="720" alt="Démo de Noskhati dans le terminal : fichiers identiques, déplacés, différents ou manquants, avec 2 contenus retrouvés sur 4">
+</a>
+
+Vérifie qu’une sauvegarde contient bien vos fichiers, même renommés ou déplacés. Le contrôle se fait hors ligne et ne modifie aucun fichier.
+
+`Go` `SHA-256`
+
+[Voir le code](https://github.com/elkouaym/noskhati) · Démo avec des fichiers fictifs
 
 ## Technologies
 
