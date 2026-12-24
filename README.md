@@ -35,8 +35,8 @@ Une application de gestion pour les sociétés de livraison dont les colis sont 
 ## Activité GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
-  <img src="profile-3d-contrib/profile-green.svg" width="100%" alt="Vue 3D de mes contributions GitHub sur les douze derniers mois">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
+  <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Vue 3D de mes contributions GitHub sur les douze derniers mois">
 </picture>
 
 ## Formation et certifications
