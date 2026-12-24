@@ -1,135 +1,47 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Bienvenue+sur+mon+profil+GitHub+%F0%9F%91%8B;Je+suis+Mohamed+ELKOUAY;Futur+Ing%C3%A9nieur+en+Informatique;Curieux%2C+ambitieux+et+passionn%C3%A9+par+l%27innovation" alt="Typing SVG" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg">
+  <img src="assets/banniere-light.svg" width="100%" alt="Mohamed Elkouay, étudiant ingénieur en 4ᵉ année à l’EMSI Casablanca. Recherche un stage PFA pour l’été 2027.">
+</picture>
 
-<h3 align="center">
-Étudiant en 4ᵉ année Génie Informatique à l’EMSI <br>
-Développeur Web & Logiciel à Casablanca
-</h3>
+Je suis étudiant en 4ᵉ année de génie informatique à l’EMSI Casablanca. Je développe des applications web et des outils d’analyse de données. **Je cherche un stage PFA pour l’été 2027.**
 
+[Email](mailto:elkouaysimo@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-elkouay-a8530b371) · [Tous mes dépôts](https://github.com/elkouaym?tab=repositories)
 
+## Projet principal : SmartLogistics
 
----
+<a href="https://github.com/elkouaym/smartlogistics">
+  <img src="https://raw.githubusercontent.com/elkouaym/smartlogistics/main/docs/screenshots/dashboard-1920.png" width="100%" alt="Tableau de bord de SmartLogistics : taux de livraison, retours, coût par colis et alertes, sur des données de démonstration">
+</a>
 
-## 👨‍💻 À propos de moi
+Une application de gestion pour les sociétés de livraison dont les colis sont payés à la réception : colis, tournées, contrôle de caisse en fin de journée et analyse des retours. Elle aide à répondre à une question précise : un taux de retour élevé vient-il du livreur ou des colis qu’on lui confie ?
 
-- 🎓 Étudiant en **4ᵉ année Génie Informatique à l’EMSI**
-- 🎓 Titulaire d’un **Bac+2 Technicien Spécialisé en Développement Informatique – OFPPT**
-- 💻 Passionné par le **développement web**, le **développement logiciel** et les **bases de données**
-- 🔭 Je travaille sur des projets web avec **Laravel, React.js et Spring Boot**
-- 🌱 J’améliore mes compétences en **Django, React.js, Vue.js et API REST**
-- 👯 Ouvert aux collaborations sur des **projets web open source**
-- 📫 Contact : **elkouaysimo@gmail.com**
-- ⚡ J’aime transformer des idées en applications web concrètes
+`Python` `Flask` `React` `TypeScript` `SQLite` `pandas` `Docker`
 
----
+[Voir le code](https://github.com/elkouaym/smartlogistics) · Données fictives, pas encore de démo en ligne
 
-## 🌐 Me contacter
+## Autres projets
 
-<p align="left">
-  <a href="mailto:elkouaysimo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-elkouaysimo%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/elkouaym">
-    <img src="https://img.shields.io/badge/GitHub-elkouaym-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+- **[Détection d’anomalies réseau](https://github.com/elkouaym/network-traffic-anomaly-detection)** (Python, scikit-learn) : repère les minutes de trafic inhabituelles et mesure ses propres erreurs, sur des données simulées.
+- **[NetPulse](https://github.com/elkouaym/netpulse-4iir)** (Python, SQLite) : mesure la stabilité d’une connexion HTTPS et exporte les résultats en CSV.
+- **[Noskhati](https://github.com/elkouaym/noskhati)** (Go) : vérifie qu’une sauvegarde contient bien vos fichiers, même renommés ou déplacés.
 
----
+## Technologies
 
-## 🛠️ Langages et technologies
+- **Langages :** Python, Java, JavaScript, TypeScript, PHP, SQL
+- **Web :** React, Flask, FastAPI, Laravel, Spring Boot, Django
+- **Données :** PostgreSQL, MySQL, SQLite, pandas, scikit-learn
+- **Outils :** Git, GitHub Actions, Docker, Linux
 
-### 💻 Langages de programmation
+## Activité GitHub
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,php,c,cpp,js" alt="Langages de programmation" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <img src="profile-3d-contrib/profile-green.svg" width="100%" alt="Vue 3D de mes contributions GitHub sur les douze derniers mois">
+</picture>
 
-### 🌍 Frontend
+## Formation et certifications
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vue" alt="Frontend" />
-</p>
-
-### ⚙️ Backend & Frameworks
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,spring,nodejs,django,fastapi" alt="Backend et frameworks" />
-</p>
-
-### 🗄️ Bases de données
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Bases de données" />
-</p>
-
-### 🧰 Outils
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea" alt="Outils" />
-</p>
-
----
-
-## 🚀 Projets principaux
-
-### 📌 Plateforme de Gestion Documentaire Intelligente
-
-- Application de gestion documentaire avec utilisateurs, documents, workflows et notifications
-- Backend basé sur **FastAPI / Spring Boot**
-- Base de données **PostgreSQL**
-- Organisation du projet avec une architecture claire et modulaire
-- Utilisation de **Docker**, **Git** et **GitHub**
-
-### 📌 Application Web de Gestion
-
-- Application web avec authentification et opérations CRUD
-- Développement avec **PHP / Laravel, MySQL, HTML, CSS et JavaScript**
-- Gestion des utilisateurs, formulaires et données
-- Structuration du projet selon une architecture **MVC**
-
-### 📌 Projets Académiques – Génie Informatique
-
-- Développement d’applications web responsives
-- Création et consommation d’**API REST**
-- Modélisation avec **UML / Merise**
-- Gestion du code avec **Git et GitHub**
-
----
-
-## 🎓 Formation
-
-- **2025 – 2026 | En cours**  
-  Cycle Génie Informatique – EMSI
-
-- **2023 – 2025**  
-  Technicien Spécialisé en Développement Informatique – OFPPT
-
-- **2022 – 2023**  
-  Baccalauréat
-
----
-
-## 📜 Certifications
-
-- **Object-Oriented Programming in C++** — EPFL / Coursera
-- **JavaScript, jQuery & JSON** — University of Michigan / Coursera
-
----
-
-## 🤝 Compétences personnelles
-
-- Travail en équipe
-- Esprit analytique
-- Autonomie
-- Capacité d’adaptation
-- Rigueur
-- Sens de l’organisation
-- Apprentissage rapide
-
-
-
-<p align="center">
-Merci d’avoir visité mon profil GitHub 😊
-</p>
-
+- **Cycle ingénieur en génie informatique**, EMSI Casablanca, depuis 2025
+- **Technicien spécialisé en développement informatique**, OFPPT, 2023 à 2025
+- **Object-Oriented Programming in C++**, EPFL sur Coursera
+- **JavaScript, jQuery & JSON**, University of Michigan sur Coursera
